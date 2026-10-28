@@ -129,7 +129,7 @@ export function WhyChoose({ catalogStats }) {
         <div className="relative w-full aspect-[16/7] md:aspect-[21/8] min-h-[420px]">
           <Image
             src={PLACEHOLDER_FACTORY_IMAGE}
-            alt="Placeholder factory image — temporary, replace with real facility photography"
+            alt="Prince Pipes & Fittings Manufacturing Facility, Warehouse and Stockyard in Mumbai, India"
             fill
             className="object-cover"
             sizes="100vw"

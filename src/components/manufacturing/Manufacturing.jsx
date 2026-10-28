@@ -123,7 +123,7 @@ export function Manufacturing() {
               return (
                 <li key={step.id} className="flex flex-col gap-6">
                 <div className="relative w-full min-h-[300px] aspect-[4/3] rounded-2xl overflow-hidden shadow-lg border border-border/20">
-                  <Image src={step.image} alt={step.title} fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
+                  <Image src={step.image} alt={`${step.title} - Precision Pipe Fittings Manufacturing Process at Prince Pipes & Fittings`} fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
                   <div className="absolute inset-0 bg-surface/10 mix-blend-multiply" />
                 </div>
                 <div>
@@ -190,7 +190,7 @@ export function Manufacturing() {
           <div key={step.id} className={`absolute inset-0 mfg-img-${step.id} ${i === 0 ? 'opacity-100 scale-100' : 'opacity-0 scale-95'}`}>
             <Image
               src={step.image}
-              alt={`${step.title} — Prince Pipes & Fittings manufacturing stage`}
+              alt={`${step.title} - Precision Pipe Fittings Manufacturing Process at Prince Pipes & Fittings`}
               fill
               className="object-cover md:object-right mix-blend-screen opacity-80"
               priority={i === 0}

@@ -22,11 +22,11 @@ export default function TechnicalDimensionDrawing({ product }) {
   const renderDrawing = () => {
     if (drawing?.image) {
       return (
-        <img 
-          src={drawing.image} 
-          alt={`Stainless steel ${product.name.toLowerCase()} dimension drawing`}
-          className="max-w-full max-h-[300px] object-contain" 
-        />
+          <img 
+            src={drawing.image} 
+            alt={`${product.name} Engineering Dimension Drawing & Technical Blueprint - Prince Pipes & Fittings`}
+            className="max-w-full max-h-[300px] object-contain" 
+          />
       );
     }
     

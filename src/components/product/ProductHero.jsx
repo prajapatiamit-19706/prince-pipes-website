@@ -200,7 +200,7 @@ export function ProductHero({ product, category, subCategory }) {
                   >
                     <Image
                       src={img}
-                      alt={`${product.name} - View ${idx + 1}`}
+                      alt={`${product.name} - Industrial Pipe Fitting View ${idx + 1} - Prince Pipes & Fittings`}
                       fill
                       className="object-contain p-4 mix-blend-multiply group-hover:scale-105 transition-transform duration-700 ease-out"
                       sizes="(max-width: 768px) 100vw, 50vw"
@@ -254,6 +254,7 @@ export function ProductHero({ product, category, subCategory }) {
         currentIndex={activeImageIndex}
         isOpen={isViewerOpen}
         onClose={() => setIsViewerOpen(false)}
+        productName={product.name}
       />
     </section>
   );

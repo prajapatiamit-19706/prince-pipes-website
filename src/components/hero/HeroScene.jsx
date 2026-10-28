@@ -39,15 +39,17 @@ export function HeroScene({ callouts }) {
       }
     };
     
-    // Genuine deferral: wait for the browser to be completely idle
-    // No short timeout fallback that forces execution during hydration
-    if (typeof window !== 'undefined' && 'requestIdleCallback' in window) {
-      idleCallbackId = window.requestIdleCallback(init3D);
-    } else {
-      // Very safe fallback for browsers without requestIdleCallback (e.g. Safari)
-      // 5 seconds guarantees hydration and initial GSAP animations are finished
-      fallbackTimeoutId = setTimeout(init3D, 5000);
-    }
+    // Defer 3D initialization slightly so hero entrance text animations execute with 0 frame drops
+    const isMobile = typeof window !== 'undefined' && window.innerWidth < 1024;
+    const deferDelay = isMobile ? 1800 : 1200;
+
+    fallbackTimeoutId = setTimeout(() => {
+      if (typeof window !== 'undefined' && 'requestIdleCallback' in window) {
+        idleCallbackId = window.requestIdleCallback(init3D, { timeout: 2500 });
+      } else {
+        init3D();
+      }
+    }, deferDelay);
 
     return () => {
       if (idleCallbackId && 'cancelIdleCallback' in window) {

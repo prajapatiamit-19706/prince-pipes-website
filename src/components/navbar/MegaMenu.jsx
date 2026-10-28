@@ -51,7 +51,7 @@ export const MegaMenu = ({ isOpen, data, onMouseEnter, onMouseLeave }) => {
                     className="group flex items-center gap-4 hover:bg-white p-3 rounded-lg transition-all"
                   >
                     <div className="relative w-16 h-16 bg-white rounded-md overflow-hidden flex-shrink-0 shadow-sm border border-border">
-                      <Image src={item.image} alt={item.title} fill sizes="64px" className="object-cover group-hover:scale-110 transition-transform duration-500" />
+                      <Image src={item.image} alt={`${item.title} - Prince Pipes & Fittings`} fill sizes="64px" className="object-cover group-hover:scale-110 transition-transform duration-500" />
                     </div>
                     <div>
                       <h5 className="font-semibold text-text-primary group-hover:text-primary transition-colors">

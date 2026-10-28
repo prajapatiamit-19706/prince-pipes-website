@@ -182,7 +182,7 @@ export default async function ProductDetailPage({ params }) {
           <div className="lg:col-span-8 space-y-16">
             <AboutProduct description={product.description} />
             <TechnicalSpecifications specifications={product.technicalSpecifications} />
-            <TechnicalDrawing media={product.media} />
+            <TechnicalDrawing media={product.media} productName={product.name} />
             <TestingQuality testing={product.testing} />
             <Applications applications={product.applications} />
           </div>

@@ -46,7 +46,7 @@ export function HeroCategories() {
                     <div className="relative w-full h-full z-10 transition-transform duration-500 ease-out group-hover:scale-[1.03]">
                       <Image
                         src={category.image}
-                        alt={`${category.name} products`}
+                        alt={`${category.name} Industrial Pipe Fittings & Flanges - Prince Pipes & Fittings`}
                         fill
                         className="object-cover mix-blend-multiply"
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"

@@ -50,7 +50,7 @@ export function RelatedProducts({ products }) {
               {product.media?.primaryImage ? (
                 <Image 
                   src={product.media.primaryImage} 
-                  alt={product.name} 
+                  alt={`${product.name} - Related Industrial Pipe Fitting - Prince Pipes & Fittings`} 
                   fill 
                   className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 />

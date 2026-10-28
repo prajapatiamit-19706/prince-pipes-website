@@ -11,7 +11,7 @@ export function CTADrawing() {
       <div className="absolute top-[20%] left-[10%] w-[80%] h-[55.5%] z-0 pointer-events-none">
         <Image 
           src="/images/CTA/finalCTA.png"
-          alt="Threaded Barrel Nipple Engineering Drawing"
+          alt="Industrial Pipe Fitting Technical Blueprint & Dimension CAD Drawing - Prince Pipes & Fittings"
           fill
           className="object-contain"
           sizes="(max-width: 768px) 100vw, 960px"

@@ -8,7 +8,7 @@ import { ProductPlaceholder } from "./ProductPlaceholder";
 
 export default function Scene3D() {
   return (
-    <Canvas shadows={{ type: THREE.PCFShadowMap }} className="w-full h-full" dpr={[1, 2]}>
+    <Canvas shadows={{ type: THREE.PCFShadowMap }} className="w-full h-full" dpr={[1, 1.5]}>
       {/* Camera setup */}
       <PerspectiveCamera makeDefault position={[0, 0, 6]} fov={45} />
 

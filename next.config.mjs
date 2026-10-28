@@ -10,6 +10,22 @@ const nextConfig = {
       },
     ],
   },
+  async rewrites() {
+    return [
+      {
+        source: '/pdfs/:path*',
+        destination: '/catalogue_pdf/:path*',
+      },
+      {
+        source: '/catalogue.pdf',
+        destination: '/catalogue_pdf/PPF%20CATALOGUE.pdf',
+      },
+      {
+        source: '/catalogue-pdf',
+        destination: '/catalogue_pdf/PPF%20CATALOGUE.pdf',
+      },
+    ];
+  },
 };
 
 export default nextConfig;

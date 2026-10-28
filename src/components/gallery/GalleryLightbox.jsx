@@ -65,8 +65,15 @@ export const GalleryLightbox = ({
         >
           {/* Top Bar / Close Button */}
           <div className="absolute top-0 left-0 right-0 p-4 md:p-6 flex justify-between items-center pointer-events-none" style={{ zIndex: 2147483647 }}>
-            <div className="text-white/80 font-medium tracking-widest text-xs md:text-sm uppercase drop-shadow-md">
-              {currentItem?.category}
+            <div className="flex flex-col">
+              <h3 className="text-white font-semibold text-sm md:text-lg tracking-wide drop-shadow-md">
+                {currentItem?.title || currentItem?.alt}
+              </h3>
+              {currentItem?.category && (
+                <span className="text-[#c29b62] font-medium tracking-widest text-xs uppercase drop-shadow-md">
+                  {currentItem.category}
+                </span>
+              )}
             </div>
             <div className="flex items-center space-x-4 md:space-x-6 pointer-events-auto">
               <div className="text-white/80 text-xs md:text-sm font-mono tracking-widest drop-shadow-md hidden sm:block">

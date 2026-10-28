@@ -107,7 +107,7 @@ export function NextProduct({ product }) {
             {product.media?.primaryImage ? (
               <Image 
                 src={product.media.primaryImage} 
-                alt={product.name} 
+                alt={`${product.name} - Next Recommended Industrial Fitting - Prince Pipes & Fittings`} 
                 fill 
                 className="object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 ease-out"
               />

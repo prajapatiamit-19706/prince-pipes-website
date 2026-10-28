@@ -34,7 +34,7 @@ export const UtilityBar = () => {
               <div className="hidden lg:flex items-center gap-3 pr-2">
                 <Image 
                   src="/logo/msme.jpg" 
-                  alt="MSME Certified" 
+                  alt="Government of India MSME Registered Enterprise - Prince Pipes & Fittings" 
                   width={60}
                   height={32}
                   className="h-[30px] xl:h-[38px] w-auto object-contain rounded-[3px] shadow-sm"

@@ -36,9 +36,16 @@ export const HeroGalleryLoop = () => {
                 sizes="(max-width: 768px) 192px, 256px"
               />
               <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-                <span className="text-white text-sm font-medium tracking-wide drop-shadow-md translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
-                  {item.alt}
-                </span>
+                <div className="flex flex-col translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                  <span className="text-white text-sm font-semibold tracking-wide drop-shadow-md">
+                    {item.title || item.alt}
+                  </span>
+                  {item.category && item.category !== 'All' && (
+                    <span className="text-[#c29b62] text-[11px] uppercase tracking-wider font-medium drop-shadow-sm">
+                      {item.category}
+                    </span>
+                  )}
+                </div>
               </div>
             </div>
           </div>

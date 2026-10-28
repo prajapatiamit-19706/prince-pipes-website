@@ -3,7 +3,7 @@
 import { ZoomIn, Download, Maximize } from 'lucide-react';
 import Image from 'next/image';
 
-export function TechnicalDrawing({ media }) {
+export function TechnicalDrawing({ media, productName = "Industrial Pipe Fitting" }) {
   const drawingUrl = media?.dimensionDrawing || media?.technicalDrawing;
   
   if (!drawingUrl) return null;
@@ -18,7 +18,7 @@ export function TechnicalDrawing({ media }) {
         <div className="aspect-[16/9] relative w-full flex items-center justify-center">
           <Image 
             src={drawingUrl} 
-            alt="Technical Drawing" 
+            alt={`${productName} Engineering Technical Blueprint & Dimension Drawing - Prince Pipes & Fittings`} 
             fill 
             className="object-contain"
           />

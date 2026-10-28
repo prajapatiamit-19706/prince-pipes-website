@@ -14,7 +14,7 @@ export function JourneyPanel({ step, index }) {
       <div className={`absolute inset-0 z-0 mfg-panel-bg-${step.id}`}>
         <Image
           src={step.image}
-          alt={`${step.title} — Prince Pipes & Fittings manufacturing stage`}
+          alt={`${step.title} - Precision Pipe Fittings Manufacturing Process at Prince Pipes & Fittings`}
           fill
           className="object-cover opacity-100 mfg-panel-img"
           loading={index === 0 ? undefined : "lazy"}

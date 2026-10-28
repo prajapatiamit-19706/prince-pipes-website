@@ -13,7 +13,7 @@ export const Logo = ({ variant = "full", theme = "light", className }) => {
       <div className="relative w-14 h-14 md:w-16 md:h-16 flex-shrink-0">
         <Image
           src="/logo/ppfIcon.webp"
-          alt="Prince Pipes & Fittings Logo"
+          alt="Prince Pipes & Fittings - Industrial Pipe Fittings & Flanges Manufacturer Logo"
           fill
           sizes="(max-width: 768px) 56px, 64px"
           className="object-contain"

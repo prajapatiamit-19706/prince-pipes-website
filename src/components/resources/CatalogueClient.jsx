@@ -149,7 +149,8 @@ export default function CatalogueClient({ productsData, industriesData }) {
               Explore Products
             </a>
             <a 
-              href="/catalogue_pdf/PPF CATALOGUE.pdf"
+              href="/catalogue_pdf/PPF%20CATALOGUE.pdf"
+              download="PPF CATALOGUE.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="px-6 py-3 rounded-lg bg-white hover:bg-slate-50 border border-slate-300 text-slate-700 font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#142E57] flex items-center"
@@ -254,9 +255,10 @@ export default function CatalogueClient({ productsData, industriesData }) {
             Download our product catalogue for a convenient overview of our available fittings and solutions.
           </p>
           <a 
-              href="/catalogue_pdf/PPF CATALOGUE.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
+            href="/catalogue_pdf/PPF%20CATALOGUE.pdf"
+            download="PPF CATALOGUE.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             className="group px-5 py-2.5 rounded-lg bg-white hover:bg-slate-100 text-[#142E57] font-bold transition-colors shadow-lg shadow-black/10 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[#142E57] focus:ring-white flex items-center relative z-10 w-fit"
           >
             <svg className="w-5 h-5 mr-2 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24">

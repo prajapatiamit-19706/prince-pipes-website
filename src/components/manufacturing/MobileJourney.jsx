@@ -22,7 +22,7 @@ export function MobileJourney({ steps }) {
                 <div className="relative w-full min-h-[250px] aspect-[4/3] rounded-2xl overflow-hidden border border-border/20 transform-gpu">
                   <Image 
                     src={step.image} 
-                    alt={`${step.title} — Prince Pipes & Fittings manufacturing stage`} 
+                    alt={`${step.title} - Precision Pipe Fittings Manufacturing Process at Prince Pipes & Fittings`} 
                     fill 
                     className="object-cover" 
                     loading="lazy" 

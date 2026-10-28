@@ -22,7 +22,7 @@ export function SubcategoryCard({ categorySlug, subcategory }) {
         {subcategory.image ? (
           <Image
             src={imageUrl}
-            alt={subcategory.name}
+            alt={`${subcategory.name} - Industrial Pipe Fittings & Flanges - Prince Pipes & Fittings`}
             fill
             className="object-cover motion-safe:group-hover:scale-[1.03] transition-transform duration-500 ease-out"
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"

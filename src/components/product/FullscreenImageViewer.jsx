@@ -7,7 +7,7 @@ import { X, ChevronLeft, ChevronRight, ZoomIn, ZoomOut } from 'lucide-react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 
-export function FullscreenImageViewer({ images, currentIndex, isOpen, onClose }) {
+export function FullscreenImageViewer({ images, currentIndex, isOpen, onClose, productName = "Industrial Pipe Fitting" }) {
   const [index, setIndex] = useState(currentIndex);
   const [scale, setScale] = useState(1);
   const [mounted, setMounted] = useState(false);
@@ -175,7 +175,7 @@ export function FullscreenImageViewer({ images, currentIndex, isOpen, onClose })
         >
           <Image
             src={currentImage}
-            alt={`Product full view ${index + 1}`}
+            alt={`${productName} High-Resolution Detailed Inspection View ${index + 1} - Prince Pipes & Fittings`}
             fill
             className="object-contain"
             sizes="100vw"
